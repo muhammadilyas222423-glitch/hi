@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    @apply text-brand-charcoal bg-brand-cream overflow-x-hidden;
+    font-family: "DM Sans", sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-outfit;
+  }
+
+  .font-outfit {
+    font-family: "Outfit", sans-serif;
+  }
+
+  .font-serif {
+    font-family: "Cormorant Garamond", serif;
+  }
+
+  .font-mono {
+    font-family: "IBM Plex Mono", monospace;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass-nav {
+    @apply bg-brand-cream/85 backdrop-blur-xl border border-brand-mist text-brand-charcoal;
+  }
+  
+  .glass-card {
+    @apply bg-white/10 backdrop-blur border border-white/20;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-brand-cream;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-brand-steel/50 rounded-full border-2 border-solid border-brand-cream;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-brand-steel;
+}
+
+/* Base animations */
+.hover-lift {
+  @apply transition-all duration-300 ease-in-out;
+}
+.hover-lift:hover {
+  transform: translateY(-8px);
+}
+
+.magnetic-hover {
+  @apply transition-transform duration-300;
+}
+.magnetic-hover:hover {
+  transform: scale(1.03);
+}
